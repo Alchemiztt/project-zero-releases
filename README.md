@@ -1,6 +1,6 @@
-# ZERO Star
+# Project ZERO
 
-Releases of ZERO Star, a hauling planner for Star Citizen on Windows. It reads your contract
+Releases of Project ZERO, a hauling planner for Star Citizen on Windows. It reads your contract
 offers off the screen, plans the route, and ticks stops as you fly them.
 
 **Download:** [ZERO-Star-Setup.exe](https://github.com/Alchemiztt/zero-star-releases/releases/latest/download/ZERO-Star-Setup.exe)
@@ -10,4 +10,4 @@ offers off the screen, plans the route, and ticks stops as you fly them.
 - The app updates itself from this page. It only looks at the game window and reads Game.log;
   pictures of your game and your Game.log stay on your PC.
 
-ZERO Star is a fan-made tool, not affiliated with Cloud Imperium Games.
+Project ZERO is a fan-made tool, not affiliated with Cloud Imperium Games.
