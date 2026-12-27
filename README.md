@@ -3,7 +3,7 @@
 Releases of Project ZERO, a hauling planner for Star Citizen on Windows. It reads your contract
 offers off the screen, plans the route, and ticks stops as you fly them.
 
-**Download:** [ZERO-Star-Setup.exe](https://github.com/Alchemiztt/zero-star-releases/releases/latest/download/ZERO-Star-Setup.exe)
+**Download:** [Project-ZERO-Setup.exe](https://github.com/Alchemiztt/project-zero-releases/releases/latest/download/Project-ZERO-Setup.exe)
 
 - Run the game in Borderless or Windowed.
 - Ctrl+Alt+W: watch the game. Ctrl+Alt+S: read the screen now. Change them in Settings.
